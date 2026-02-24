@@ -9,7 +9,7 @@ Perfect for fresh servers, containers, and quick SSH sessions.
 ## 🚀 One-line install
 
 ```
-curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Klick3R-1/microbsscipt/main/micro-bootstrap.sh | bash
 ```
 
 Done. Open files with:
@@ -43,7 +43,7 @@ You can override defaults via environment variables.
 ### Clipboard mode (recommended for SSH)
 
 ```
-curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_CLIPBOARD=terminal bash
+curl -fsSL https://raw.githubusercontent.com/Klick3R-1/microbsscipt/main/micro-bootstrap.sh | MICRO_CLIPBOARD=terminal bash
 ```
 
 Options:
@@ -58,7 +58,7 @@ external
 ### Change tab size
 
 ```
-curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_TABSIZE=4 bash
+curl -fsSL https://raw.githubusercontent.com/Klick3R-1/microbsscipt/main/micro-bootstrap.sh | MICRO_TABSIZE=4 bash
 ```
 
 ---
@@ -66,7 +66,7 @@ curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_TABSIZE=4 bash
 ### Skip shell edits
 
 ```
-curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_NO_SHELLRC=1 bash
+curl -fsSL https://raw.githubusercontent.com/Klick3R-1/microbsscipt/main/micro-bootstrap.sh | MICRO_NO_SHELLRC=1 bash
 ```
 
 ---
@@ -74,7 +74,7 @@ curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_NO_SHELLRC=1 bash
 ### Only write config (skip install)
 
 ```
-curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_ONLY_CONFIG=1 bash
+curl -fsSL https://raw.githubusercontent.com/Klick3R-1/microbsscipt/main/micro-bootstrap.sh | MICRO_ONLY_CONFIG=1 bash
 ```
 
 ---
@@ -82,7 +82,7 @@ curl -fsSL https://YOUR-DOMAIN/micro-bootstrap.sh | MICRO_ONLY_CONFIG=1 bash
 ## 🔐 Safer install (review first)
 
 ```
-curl -fsSLo micro-bootstrap.sh https://YOUR-DOMAIN/micro-bootstrap.sh
+curl -fsSLo micro-bootstrap.sh https://raw.githubusercontent.com/Klick3R-1/microbsscipt/main/micro-bootstrap.sh
 micro micro-bootstrap.sh
 bash micro-bootstrap.sh
 ```
